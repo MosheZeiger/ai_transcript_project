@@ -14,6 +14,8 @@ dependencies = [
     "typer",
     "soundfile",
     "numpy",
+    "pandas>=2.3.3",
+    "fastapi>=0.136.1",
 ]
 
 [tool.uv]
